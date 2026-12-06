@@ -14,7 +14,7 @@
         define(factory);
     } else {
         // For browser global environment
-        global.Indexed = factory();
+        global.Reindexed = factory();
     }
 }(typeof window !== "undefined" ? window : this, function() {
 
@@ -623,7 +623,7 @@ const LIVE_UMAPS = new Map();
 const LIVE_UMAPS_EXP = new Map();
 const LIVE_CUSTOM_DRIVERS = new Map();
 
-globalThis.Reindexed = class {
+return class {
     static version = "1.0.0";
     static HAS_IDB = checkIDB();
     static HAS_COOKIES = checkCookies();
